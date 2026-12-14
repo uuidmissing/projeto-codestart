@@ -23,6 +23,18 @@ section {
     margin-bottom: 15px;
     border-radius: 8px;
 }
+
+#contato {
+    text-align: center;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    background: linear-gradient(to left, #4a08e4, #a10c8d);
+}
+
+#contato h4 {
+    font-family: 'Times New Roman', Times, serif;
+    color:aquamarine
+}
 /* Títulos */
 h2 {
     color: #12345a;
